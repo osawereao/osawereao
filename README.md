@@ -1,4 +1,4 @@
-# Hi there, I'm Anthony Osawere 👋
+# Anthony Osawere, AO™
 
 **Software Engineer • Solution Architect • UI/UX Designer**  
 📍 United Kingdom | 🌐 [osawere.com](https://osawere.com) | 💼 [LinkedIn](https://linkedin.com/in/osawereao) | ✉️ [anthony@osawere.com](mailto:anthony@osawere.com)
